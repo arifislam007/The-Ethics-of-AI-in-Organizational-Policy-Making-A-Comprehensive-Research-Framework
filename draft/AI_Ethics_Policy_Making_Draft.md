@@ -1,8 +1,18 @@
 # The Ethics of AI in Organizational Policy-Making: A Comprehensive Research Framework
 
-**Author:** [Author Name]  
-**Institution:** [Institution Name]  
+**Authors:**  
+**MD AREFUL ISLAM**<sup>1</sup>, **Mosfeka Zanna**<sup>2</sup>, **Serajul Salekin Nowshad**<sup>3</sup>
+
+<sup>1</sup>Department of [Department], [University/Institution], [Address]  
+<sup>2</sup>Department of [Department], [University/Institution], [Address]  
+<sup>3</sup>Department of [Department], [University/Institution], [Address]
+
+**Corresponding Author:** MD AREFUL ISLAM  
+**Email:** [email@domain.com]
+
 **Date:** February 2026
+
+---
 
 ---
 
@@ -1825,6 +1835,96 @@ The stakes could not be higher. The decisions we make today about AI ethics will
 ## References
 
 ### Academic Sources
+
+[1] R. Binns, "Fairness in machine learning: Lessons from political philosophy," in *Proc. 2018 Conf. Fairness, Accountability, Transparency*, New York, NY, USA, 2018, pp. 1-11. [Online]. Available: https://doi.org/10.1145/3157522.3157523
+
+[2] B. D. Mittelstadt, P. Allo, M. Taddeo, S. Wachter, and L. Floridi, "The ethics of algorithms: Mapping the debate," *Big Data Society*, vol. 3, no. 2, pp. 1-21, 2016. [Online]. Available: https://doi.org/10.1177/2053951716679679
+
+[3] C. O'Neil, *Weapons of math destruction: How big data increases inequality and threatens democracy*. New York: Crown Publishers, 2016.
+
+[4] V. Eubanks, *Automating inequality: How high-tech tools profile, police, and punish the poor*. New York: St. Martin's Press, 2018.
+
+[5] A. Kasirzadeh and A. Smart, "The use and misuse of counterfactuals in ethical machine learning," in *Proc. 2021 ACM Conf. Fairness, Accountability, Transparency*, 2021, pp. 228-236. [Online]. Available: https://doi.org/10.1145/3442188.3445899
+
+[6] J. Burrell, "How the machine 'thinks': Understanding opacity in machine learning algorithms," *Big Data Society*, vol. 3, no. 1, pp. 1-12, 2016. [Online]. Available: https://doi.org/10.1177/2053951715622512
+
+[7] N. Mehrabi, F. Morstatter, N. Saxena, K. Lerman, and A. Galstyan, "A survey on bias and fairness in machine learning," *ACM Comput. Surveys*, vol. 54, no. 6, pp. 1-35, 2021. [Online]. Available: https://doi.org/10.1145/3457607
+
+[8] J. Dastin, "Amazon scraps secret AI recruiting tool that showed bias against women," *Reuters*, Oct. 9, 2018. [Online]. Available: https://www.reuters.com/article/us-amazon-com-jobs-automation-insight/
+
+[9] B. Friedman and H. Nissenbaum, "Bias in computer systems," *ACM Trans. Inform. Syst.*, vol. 14, no. 3, pp. 330-347, 1996. [Online]. Available: https://doi.org/10.1145/230538.230561
+
+[10] J. Angwin, J. Larson, S. Mattu, and L. Kirchner, "Machine bias: Risk assessments in criminal sentencing," *ProPublica*, May 23, 2016. [Online]. Available: https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
+
+[11] Z. Obermeyer, B. Powers, C. Vogeli, and S. Mullainathan, "Dissecting racial bias in an algorithm used to manage the health of populations," *Science*, vol. 366, no. 6464, pp. 447-453, 2019. [Online]. Available: https://doi.org/10.1126/science.aax2342
+
+[12] J. Buolamwini and T. Gebru, "Gender shades: Intersectional accuracy disparities in commercial gender classification," in *Proc. Conf. Fairness, Accountability, Transparency*, 2018, pp. 77-91. [Online]. Available: https://doi.org/10.1145/3157522.3157582
+
+[13] J. Kleinberg, S. Mullainathan, and M. Raghavan, "Inherent trade-offs in the fair determination of risk scores," *arXiv preprint arXiv:1609.05807*, 2016. [Online]. Available: https://arxiv.org/abs/1609.05807
+
+[14] M. Hardt, E. Price, and N. Srebro, "Equality of opportunity in supervised learning," in *Adv. Neural Information Processing Systems*, 2016, pp. 3315-3323. [Online]. Available: https://papers.nips.cc/paper/6374-equality-of-opportunity-in-supervised-learning
+
+[15] D. Castelvecchi, "Can we open the black box of AI?" *Nature News*, vol. 538, no. 7623, p. 20, 2016. [Online]. Available: https://doi.org/10.1038/538020a
+
+[16] A. Matthias, "The responsibility gap: Ascribing responsibility for the actions of learning automata," *Ethics Inform. Technol.*, vol. 6, no. 3, pp. 175-183, 2004. [Online]. Available: https://doi.org/10.1007/s10676-004-3422-1
+
+[17] M. C. Elish, "Moral crumple zones: Cautionary tales in human-robot interaction," *Engag. Sci. Technol. Society*, vol. 5, pp. 40-60, 2019. [Online]. Available: https://doi.org/10.17351/ests2019.260
+
+[18] H. Nissenbaum, "Accountability in a computerized society," *Sci. Eng. Ethics*, vol. 2, no. 1, pp. 25-42, 1996. [Online]. Available: https://doi.org/10.1007/BF02639315
+
+[19] K. Goddard, A. Roudsari, and J. C. Wyatt, "Automation bias: A systematic review of frequency, effect mediators, and mitigators," *J. Amer. Med. Inform. Assoc.*, vol. 19, no. 1, pp. 121-127, 2012. [Online]. Available: https://doi.org/10.1136/amiajnl-2011-000089
+
+[20] J. Rawls, *A theory of justice*. Cambridge, MA: Harvard Univ. Press, 1971.
+
+[21] D. Hellman, "Measuring algorithmic fairness," *Virginia Law Rev.*, vol. 106, no. 4, pp. 811-866, 2020.
+
+[22] A. Narayanan and V. Shmatikov, "Robust de-anonymization of large sparse datasets," in *2008 IEEE Symp. Security Privacy*, 2008, pp. 111-125. [Online]. Available: https://doi.org/10.1109/SP.2008.33
+
+[23] C. Dwork and A. Roth, *The algorithmic foundations of differential privacy*. Foundations and Trends in Theoretical Computer Science, vol. 9, no. 3-4, pp. 211-407, 2014. [Online]. Available: https://doi.org/10.1561/0400000042
+
+[24] B. McMahan, E. Moore, D. Ramage, S. Hampson, and B. A. y Arcas, "Communication-efficient learning of deep networks from decentralized data," in *Artif. Intell. Statistics*, 2017, pp. 1273-1282. [Online]. Available: http://proceedings.mlr.press/v54/mcmahan17a.html
+
+[25] E. Brynjolfsson and A. McAfee, *The second machine age: Work, progress, and prosperity in a time of brilliant technologies*. New York: W.W. Norton, 2014.
+
+[26] Future of Life Institute, "Asilomar AI principles," 2017. [Online]. Available: https://futureoflife.org/ai-principles/
+
+[27] IEEE, "Ethically aligned design: A vision for prioritizing human well-being with autonomous and intelligent systems," First ed., 2019. [Online]. Available: https://ethicsinaction.ieee.org/
+
+[28] European Commission, "Ethics guidelines for trustworthy AI," High-Level Expert Group on Artificial Intelligence, Brussels, Belgium, 2019. [Online]. Available: https://ec.europa.eu/digital-single-market/en/news/ethics-guidelines-trustworthy-ai
+
+[29] I. van de Poel, "Embedding values in artificial intelligence (AI) systems," *Minds Machines*, vol. 30, no. 3, pp. 385-409, 2020. [Online]. Available: https://doi.org/10.1007/s11023-020-09537-4
+
+[30] D. Reisman, J. Schultz, K. Crawford, and M. Whittaker, "Algorithmic impact assessments: Toward accountable automation in public agencies," AI Now Institute, New York, NY, USA, 2018. [Online]. Available: https://ainowinstitute.org/aiareport2018.pdf
+
+[31] European Commission, "Proposal for a regulation laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)," Brussels, Belgium, 2021. [Online]. Available: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0206
+
+[32] The White House, "Blueprint for an AI bill of rights: Making automated systems work for the American people," Office of Science and Technology Policy, Washington, DC, USA, 2022. [Online]. Available: https://www.whitehouse.gov/ostp/ai-bill-of-rights/
+
+[33] OECD, "Recommendation of the Council on artificial intelligence," OECD Legal Instruments, Paris, France, 2019. [Online]. Available: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449
+
+[34] UNESCO, "Recommendation on the ethics of artificial intelligence," Paris, France, 2021. [Online]. Available: https://unesdoc.unesco.org/ark:/48223/pf0000381137
+
+[35] M. Mitchell, S. Wu, A. Zaldivar, P. Barnes, L. Vasserman, B. Hutchinson, E. Spitzer, I. D. Raji, and T. Gebru, "Model cards for model reporting," in *Proc. Conf. Fairness, Accountability, Transparency*, 2019, pp. 220-229. [Online]. Available: https://doi.org/10.1145/3287560.3287596
+
+[36] T. Gebru, J. Morgenstern, B. Vecchione, J. W. Vaughan, H. Wallach, H. Daumé III, and K. Crawford, "Datasheets for datasets," *Commun. ACM*, vol. 64, no. 12, pp. 86-92, 2021. [Online]. Available: https://doi.org/10.1145/3458723
+
+[37] C. Cath, S. Wachter, B. Mittelstadt, M. Taddeo, and L. Floridi, "Artificial intelligence and the 'good society': The US, EU, and UK approach," *Sci. Eng. Ethics*, vol. 24, no. 2, pp. 505-528, 2018. [Online]. Available: https://doi.org/10.1007/s11948-017-9901-7
+
+[38] M. T. Ribeiro, S. Singh, and C. Guestrin, ""Why should I trust you?" Explaining the predictions of any classifier," in *Proc. 22nd ACM SIGKDD Int. Conf. Knowledge Discovery Data Mining*, 2016, pp. 1135-1144. [Online]. Available: https://doi.org/10.1145/2939672.2939778
+
+[39] M. Ananny and K. Crawford, "Seeing without knowing: Limitations of the transparency ideal and its application to algorithmic accountability," *New Media Society*, vol. 20, no. 3, pp. 973-989, 2018. [Online]. Available: https://doi.org/10.1177/1461444816676645
+
+[40] N. Seaver, "Algorithms as culture: Some tactics for the ethnography of algorithmic systems," *Big Data Society*, vol. 4, no. 2, pp. 1-12, 2017. [Online]. Available: https://doi.org/10.1177/2053951717738104
+
+[41] A. Jobin, M. Ienca, and E. Vayena, "The global landscape of AI ethics guidelines," *Nature Machine Intell.*, vol. 1, no. 9, pp. 389-399, 2019. [Online]. Available: https://doi.org/10.1038/s42256-019-0088-2
+
+[42] AlgorithmWatch, "Automating society: Taking stock of automated decision-making in the EU," Berlin, Germany, 2021. [Online]. Available: https://algorithmwatch.org/en/automating-society/
+
+[43] AI Now Institute, "Litigating algorithms: Challenging government use of algorithmic decision systems," New York, NY, USA, 2018. [Online]. Available: https://ainowinstitute.org/litigatingalgorithms.pdf
+
+[44] Partnership on AI, "Responsible practices for ML engineering," 2018. [Online]. Available: https://www.partnershiponai.org/paper/responsible-practices-for-ml-engineering/
+
+---
 
 Angwin, J., Larson, J., Mattu, S., & Kirchner, L. (2016). Machine bias: Risk assessments in criminal sentencing. *ProPublica*, May 23. https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
 
